@@ -86,9 +86,10 @@ I primarily build native iOS applications with **Swift** and **SwiftUI**, alongs
 
 ---
 
-## Let's Connect
+## 👀 Got Something Interesting?
 
-Always happy to collaborate with engineers, open-source maintainers, and teams building thoughtful products.
+Always open to meaningful collaborations, open-source contributions, and conversations around software engineering.
 
-- **Email:** [anubhavcodes7@gmail.com](mailto:anubhavcodes7@gmail.com)
-- **GitHub:** [@AnubhavGitHub07](https://github.com/AnubhavGitHub07)
+**Looking to collaborate or have something interesting to discuss?**
+
+📩 [Email Me](mailto:anubhavcodes7@gmail.com) · 💻 [GitHub](https://github.com/AnubhavGitHub07)
