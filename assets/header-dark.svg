@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="328" viewBox="0 0 880 328" role="img" aria-label="Anubhav.swift — Xcode editor and SwiftUI preview for Anubhav Dwivedi, active OneBusAway iOS contributor">
+  <defs>
+    <linearGradient id="swiftOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FA7343"/>
+      <stop offset="100%" stop-color="#E54728"/>
+    </linearGradient>
+    <linearGradient id="phoneBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#202229"/>
+      <stop offset="100%" stop-color="#191B20"/>
+    </linearGradient>
+    <clipPath id="windowClip">
+      <rect x="1" y="1" width="878" height="326" rx="12" ry="12"/>
+    </clipPath>
+    <style>
+      .ui { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .code { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; font-size: 14.5px; }
+      .ln { fill: #515766; text-anchor: end; font-size: 13px; }
+      .kw { fill: #FC5FA3; font-weight: 500; }
+      .ty { fill: #5DD8FF; }
+      .st { fill: #FC6A5D; }
+      .pl { fill: #ECEFF4; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#windowClip)">
+    <!-- Window Canvas -->
+    <rect x="1" y="1" width="878" height="326" fill="#1B1D22"/>
+
+    <!-- Title Bar -->
+    <rect x="1" y="1" width="878" height="39" fill="#25272D"/>
+    <line x1="1" y1="40" x2="879" y2="40" stroke="#33363F" stroke-width="1"/>
+
+    <!-- macOS Traffic Lights -->
+    <circle cx="23" cy="20.5" r="5.5" fill="#FF5F56"/>
+    <circle cx="41" cy="20.5" r="5.5" fill="#FFBD2E"/>
+    <circle cx="59" cy="20.5" r="5.5" fill="#27C93F"/>
+
+    <!-- Swift File Icon -->
+    <rect x="78" y="11.5" width="18" height="18" rx="4.5" fill="url(#swiftOrange)"/>
+    <path d="M84.6 16.3 L89.5 20.5 L84.6 24.7" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Filename & Meta Tags -->
+    <text x="104" y="25" class="ui" fill="#E6EDF3" font-size="13.5" font-weight="500">Anubhav.swift</text>
+    <text x="859" y="24.5" class="ui" fill="#8B949E" font-size="12.5" text-anchor="end">iOS · Swift · SwiftUI · Open Source</text>
+
+    <!-- Pane Divider -->
+    <line x1="536" y1="40" x2="536" y2="327" stroke="#2D3038" stroke-width="1"/>
+
+    <!-- Left Pane: Line Numbers -->
+    <text x="38" y="84" class="code ln">1</text>
+    <text x="38" y="110" class="code ln">2</text>
+    <text x="38" y="136" class="code ln">3</text>
+    <text x="38" y="162" class="code ln">4</text>
+    <text x="38" y="188" class="code ln">5</text>
+    <text x="38" y="214" class="code ln">6</text>
+    <text x="38" y="240" class="code ln">7</text>
+    <text x="38" y="266" class="code ln">8</text>
+    <text x="38" y="292" class="code ln">9</text>
+
+    <!-- Left Pane: SwiftUI Code -->
+    <text x="58" y="84" class="code">
+      <tspan class="kw">struct</tspan><tspan class="pl"> </tspan><tspan class="ty">Anubhav</tspan><tspan class="pl">: </tspan><tspan class="ty">View</tspan><tspan class="pl"> {</tspan>
+    </text>
+    <text x="88" y="110" class="code">
+      <tspan class="kw">let</tspan><tspan class="pl"> role = </tspan><tspan class="st">"iOS &amp; Full-Stack Dev"</tspan>
+    </text>
+    <text x="88" y="136" class="code">
+      <tspan class="kw">let</tspan><tspan class="pl"> openSource = </tspan><tspan class="st">"OneBusAway (iOS · OTPKit)"</tspan>
+    </text>
+    <text x="88" y="162" class="code">
+      <tspan class="kw">let</tspan><tspan class="pl"> stack = [.swiftUI, .uiKit, .fastAPI]</tspan>
+    </text>
+    <text x="88" y="214" class="code">
+      <tspan class="kw">var</tspan><tspan class="pl"> body: </tspan><tspan class="kw">some</tspan><tspan class="pl"> </tspan><tspan class="ty">View</tspan><tspan class="pl"> {</tspan>
+    </text>
+    <text x="118" y="240" class="code">
+      <tspan class="ty">Portfolio</tspan><tspan class="pl">(shipping: .iOS)</tspan>
+    </text>
+    <text x="88" y="266" class="code">
+      <tspan class="pl">}</tspan>
+    </text>
+    <text x="58" y="292" class="code">
+      <tspan class="pl">}</tspan>
+    </text>
+
+    <!-- Right Pane: SwiftUI Canvas Preview -->
+    <text x="556" y="65" class="ui" fill="#8B949E" font-size="11.5" font-weight="500" letter-spacing="1.4">PREVIEW</text>
+
+    <!-- iPhone Device Frame (centered at x=708) -->
+    <rect x="606" y="76" width="204" height="236" rx="28" fill="url(#phoneBg)" stroke="#383C46" stroke-width="1.2"/>
+
+    <!-- Dynamic Island -->
+    <rect x="679" y="87" width="58" height="9" rx="4.5" fill="#0A0B0D"/>
+
+    <!-- Avatar Badge -->
+    <circle cx="708" cy="123" r="20" fill="url(#swiftOrange)"/>
+    <text x="708" y="130" class="ui" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="middle">A</text>
+
+    <!-- Profile Name & Role -->
+    <text x="708" y="162" class="ui" fill="#F0F3F6" font-size="16.5" font-weight="700" text-anchor="middle">Anubhav</text>
+    <text x="708" y="179" class="ui" fill="#8B949E" font-size="11.5" text-anchor="middle">iOS · OneBusAway Contributor</text>
+
+    <!-- Divider -->
+    <line x1="622" y1="193" x2="794" y2="193" stroke="#2F333C" stroke-width="1"/>
+
+    <!-- Project Cards -->
+    <g>
+      <rect x="622" y="203" width="172" height="27" rx="7" fill="#262932" stroke="#323642" stroke-width="0.8"/>
+      <rect x="633" y="213.5" width="6" height="6" rx="1.5" fill="#34C759"/>
+      <text x="647" y="220.5" class="ui" fill="#E6EDF3" font-size="12" font-weight="500">OneBusAway</text>
+      <text x="784" y="220" class="ui" fill="#34C759" font-size="10" font-weight="600" text-anchor="end">OSS</text>
+    </g>
+
+    <g>
+      <rect x="622" y="237" width="172" height="27" rx="7" fill="#262932" stroke="#323642" stroke-width="0.8"/>
+      <rect x="633" y="247.5" width="6" height="6" rx="1.5" fill="#F05138"/>
+      <text x="647" y="254.5" class="ui" fill="#E6EDF3" font-size="12" font-weight="500">TraverseVPN</text>
+      <text x="784" y="254" class="ui" fill="#7D8590" font-size="10" font-weight="500" text-anchor="end">iOS</text>
+    </g>
+
+    <g>
+      <rect x="622" y="271" width="172" height="27" rx="7" fill="#262932" stroke="#323642" stroke-width="0.8"/>
+      <rect x="633" y="281.5" width="6" height="6" rx="1.5" fill="#F05138"/>
+      <text x="647" y="288.5" class="ui" fill="#E6EDF3" font-size="12" font-weight="500">SOLACE</text>
+      <text x="784" y="288" class="ui" fill="#7D8590" font-size="10" font-weight="500" text-anchor="end">iOS · AI</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="878" height="326" rx="12" ry="12" fill="none" stroke="#32363F" stroke-width="1.2"/>
+</svg>
