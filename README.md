@@ -12,25 +12,13 @@
   <img src="./assets/header-dark.svg" width="100%" alt="Anubhav.swift — Xcode editor and SwiftUI preview header for Anubhav Dwivedi" />
 </picture>
 
+</div>
+
 <br />
 
-<sub>Active open-source iOS contributor to <b>OneBusAway</b>, building reliable native iOS apps and full-stack systems.</sub>
+Hi, I'm **Anubhav Dwivedi** — a 3rd-year B.Tech CSE student currently working as an **iOS Developer Intern**.
 
-<br /><br />
-
-<a href="https://github.com/search?q=org%3AOneBusAway+author%3AAnubhavGitHub07+is%3Apr+is%3Amerged&type=pullrequests">
-  <img src="https://img.shields.io/github/issues-search?query=org%3AOneBusAway%20author%3AAnubhavGitHub07%20is%3Apr%20is%3Amerged&label=OneBusAway%20Merged%20PRs&color=2da44e&style=flat-square&logo=github" alt="OneBusAway Merged PRs" />
-</a>
-&nbsp;
-<a href="https://github.com/search?q=org%3AOneBusAway+author%3AAnubhavGitHub07+is%3Apr+is%3Aopen&type=pullrequests">
-  <img src="https://img.shields.io/github/issues-search?query=org%3AOneBusAway%20author%3AAnubhavGitHub07%20is%3Apr%20is%3Aopen&label=Active%20PRs&color=1f6feb&style=flat-square&logo=git&logoColor=white" alt="OneBusAway Active PRs" />
-</a>
-&nbsp;
-<a href="mailto:anubhavcodes7@gmail.com">
-  <img src="https://img.shields.io/badge/Email-anubhavcodes7%40gmail.com-F05138?style=flat-square&logo=gmail&logoColor=white" alt="Email Anubhav Dwivedi" />
-</a>
-
-</div>
+I primarily build native iOS applications with **Swift** and **SwiftUI**, alongside **full-stack and AI/ML** projects. I also actively contribute to open source at [**OneBusAway**](https://github.com/OneBusAway), focusing on iOS reliability, concurrency, and real-world transit experiences.
 
 ---
 
