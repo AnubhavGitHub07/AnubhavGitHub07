@@ -18,8 +18,9 @@
 
 Hi, I'm **Anubhav Dwivedi** — a 3rd-year B.Tech CSE student currently working as an **iOS Developer Intern**.
 
-I primarily build native iOS applications with **Swift** and **SwiftUI**, alongside **full-stack and AI/ML** projects. I also actively contribute to open source at [**OneBusAway**](https://github.com/OneBusAway), focusing on iOS reliability, concurrency, and real-world transit experiences.
+I primarily build native iOS applications using **Swift** and **SwiftUI**, while exploring **full-stack development and AI/ML**. I'm also an active open-source contributor at [**OneBusAway**](https://github.com/OneBusAway), working on improving iOS reliability, concurrency, and real-world public transit experiences.
 
+🏆 **MLH HackBase 2.0 (2026) — Hackathon Winner**
 ---
 
 ## Open-Source Contributions
