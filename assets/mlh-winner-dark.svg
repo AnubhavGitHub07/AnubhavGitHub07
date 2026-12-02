@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="108" viewBox="0 0 880 108" role="img" aria-label="MLH HackBase 2.0 (2026) — Hackathon Winner">
+  <defs>
+    <linearGradient id="cardBgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#20222B"/>
+      <stop offset="100%" stop-color="#191B21"/>
+    </linearGradient>
+    <radialGradient id="goldGlowDark" cx="7%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#F5B942" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F5B942" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldAccentDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#E59819"/>
+    </linearGradient>
+    <linearGradient id="trophyBadgeDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD166"/>
+      <stop offset="55%" stop-color="#F5A623"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <clipPath id="mlhClipDark">
+      <rect x="1" y="1" width="878" height="106" rx="12" ry="12"/>
+    </clipPath>
+    <style>
+      .ui { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#mlhClipDark)">
+    <!-- Card Canvas -->
+    <rect x="1" y="1" width="878" height="106" fill="url(#cardBgDark)"/>
+    <rect x="1" y="1" width="878" height="106" fill="url(#goldGlowDark)"/>
+
+    <!-- Left Gold Accent Bar -->
+    <rect x="1" y="1" width="5" height="106" fill="url(#goldAccentDark)"/>
+
+    <!-- Trophy Medallion -->
+    <rect x="30" y="27" width="54" height="54" rx="14" fill="url(#trophyBadgeDark)"/>
+    <g fill="none" stroke="#1B1D22" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Cup -->
+      <path d="M48 41.5 H66 V49.5 C66 54.8 62 58.5 57 58.5 C52 58.5 48 54.8 48 49.5 Z"/>
+      <!-- Handles -->
+      <path d="M48 44 H44 C44 48.8 45.6 51.5 48.6 52"/>
+      <path d="M66 44 H70 C70 48.8 68.4 51.5 65.4 52"/>
+      <!-- Stem & Base -->
+      <line x1="57" y1="58.5" x2="57" y2="64.5"/>
+      <line x1="51" y1="65" x2="63" y2="65"/>
+    </g>
+
+    <!-- Text Content -->
+    <text x="104" y="42" class="ui" fill="#F5B942" font-size="11.5" font-weight="600" letter-spacing="1.5">MAJOR LEAGUE HACKING · RECOGNITION</text>
+    <text x="104" y="72" class="ui" fill="#F0F3F6" font-size="23" font-weight="700" letter-spacing="-0.3">MLH HackBase 2.0 — Hackathon Winner</text>
+
+    <!-- Right Year/Winner Pill -->
+    <rect x="706" y="34" width="144" height="40" rx="20" fill="#2A2417" stroke="#F5B942" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="778" y="58.5" class="mono" fill="#FFD166" font-size="12.5" font-weight="600" text-anchor="middle" letter-spacing="0.8">★ 2026 WINNER</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="878" height="106" rx="12" ry="12" fill="none" stroke="#32363F" stroke-width="1.2"/>
+</svg>
