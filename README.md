@@ -20,19 +20,7 @@ Hi, I'm **Anubhav Dwivedi** — a 3rd-year B.Tech CSE student currently working 
 
 I primarily build native iOS applications using **Swift** and **SwiftUI**, while exploring **full-stack development and AI/ML**. I'm also an active open-source contributor at [**OneBusAway**](https://github.com/OneBusAway), working on improving iOS reliability, concurrency, and real-world public transit experiences.
 
-<br />
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/mlh-winner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/mlh-winner-light.svg" />
-  <img src="./assets/mlh-winner-dark.svg" width="100%" alt="MLH HackBase 2.0 (2026) — Hackathon Winner" />
-</picture>
-
-</div>
-
-<br />
 
 ---
 
