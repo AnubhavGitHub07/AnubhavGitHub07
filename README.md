@@ -21,6 +21,7 @@ Hi, I'm **Anubhav Dwivedi** — a 3rd-year B.Tech CSE student currently working 
 I primarily build native iOS applications using **Swift** and **SwiftUI**, while exploring **full-stack development and AI/ML**. I'm also an active open-source contributor at [**OneBusAway**](https://github.com/OneBusAway), working on improving iOS reliability, concurrency, and real-world public transit experiences.
 
 🏆 **MLH HackBase 2.0 (2026) — Hackathon Winner**
+
 ---
 
 ## Open-Source Contributions
@@ -36,11 +37,11 @@ I primarily build native iOS applications using **Swift** and **SwiftUI**, while
 | Repository | Pull Request | Engineering Focus |
 | :--- | :--- | :--- |
 | `onebusaway-ios` | [#1980](https://github.com/OneBusAway/onebusaway-ios/pull/1980) | Guarded `RootInterfaceSwap` against overlapping mid-session UIKit reloads using `NSMapTable` weak window tracking and 7 regression tests |
-| `otpkit` | [#166](https://github.com/OneBusAway/otpkit/pull/166) | Refreshed stale `CLLocationManager` fixes with concurrent caller coalescing and cancellation safety |
-| `onebusaway-ios` | [#2031](https://github.com/OneBusAway/onebusaway-ios/pull/2031) | Eliminated async clear race in `AgencyAlertsStore` on region changes and notified delegates synchronously |
-| `onebusaway-ios` | [#1994](https://github.com/OneBusAway/onebusaway-ios/pull/1994) · [#2007](https://github.com/OneBusAway/onebusaway-ios/pull/2007) | Fixed `OBAWidget` future timeline countdowns (`entry.date`) and unified WidgetKit / Control Center bookmark reload kinds |
-| `onebusaway-ios` | [#2022](https://github.com/OneBusAway/onebusaway-ios/pull/2022) · [#1982](https://github.com/OneBusAway/onebusaway-ios/pull/1982) | Fixed DST ±1h shifts via GTFS noon − 12h anchoring and agency time zone formatting in stop schedules |
-| `onebusaway-ios` | [#2036](https://github.com/OneBusAway/onebusaway-ios/pull/2036) · [#2024](https://github.com/OneBusAway/onebusaway-ios/pull/2024) · [#1996](https://github.com/OneBusAway/onebusaway-ios/pull/1996) | Fixed `TripGeometry` schedule fallback for vehicle tracking, route direction bounds reconciliation, and region service cleanup |
+| `onebusaway-ios` | [#2007](https://github.com/OneBusAway/onebusaway-ios/pull/2007) | Unified shared `WidgetKinds` constants across targets and wired `ResolvedRegionPersister` to reload Control Center bookmark controls on region change |
+| `onebusaway-ios` | [#2022](https://github.com/OneBusAway/onebusaway-ios/pull/2022) | Anchored `ScheduleForRoute` stop times to GTFS noon − 12h to fix DST ±1h shifts, overnight `>24h` trips, and midnight transition edge cases |
+| `otpkit` | [#166](https://github.com/OneBusAway/otpkit/pull/166) | Refreshed stale `CLLocationManager` fixes with 30s freshness checks, concurrent caller coalescing, cancellation safety, and a reset-during-lookup guard |
+| `otpkit` | [#167](https://github.com/OneBusAway/otpkit/pull/167) | Replaced misleading `"Current location"` fallback in `TripPlannerViewModel` with localized `"Choose starting point"` prompts across all 13 locales and added Swift Testing coverage |
+| `otpkit` | [#168](https://github.com/OneBusAway/otpkit/pull/168) | Eliminated wall-clock timeout flakiness in `LocationManagerTests` concurrency and cancellation suites under stalled CI runners |
 
 ↳ **[Browse all my OneBusAway PRs (merged & open) →](https://github.com/search?q=org%3AOneBusAway+author%3AAnubhavGitHub07+is%3Apr&type=pullrequests)**
 
