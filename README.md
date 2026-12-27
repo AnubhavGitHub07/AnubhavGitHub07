@@ -79,7 +79,7 @@ I primarily build native iOS applications using **Swift** and **SwiftUI**, while
 
 | Domain | Technologies |
 | :--- | :--- |
-| **iOS & Apple** | `Swift` `SwiftUI` `UIKit` `WidgetKit` `CoreLocation` `WireGuardKit` `Network Extension` `XCTest` `Xcode` |
+| **iOS & Apple** | `Swift` `SwiftUI` `UIKit` `WidgetKit` `CoreLocation` `Swift Concurrency` `WireGuardKit` `Network Extension` `Swift Testing` `XCTest` `Xcode` |
 | **Frontend** | `React` `Next.js` `TypeScript` `JavaScript` `Tailwind CSS` `HTML/CSS` |
 | **Backend** | `Python` `FastAPI` `Node.js` `Express.js` `REST APIs` |
 | **Databases** | `Firebase` `Firestore` `MongoDB` `PostgreSQL` `MySQL` |
